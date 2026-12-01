@@ -1,5 +1,7 @@
 # Mini RTOS for Cortex-M0+
 
+![stm32-mini-rtos technical overview](docs/figure.jpg)
+
 A small preemptive kernel in bare-metal C for the NUCLEO-G0B1RE. No HAL, no vendor RTOS.
 
 > **Status: compiles without warnings; not yet tested on hardware.**
